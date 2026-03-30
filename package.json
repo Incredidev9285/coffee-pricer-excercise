@@ -1,0 +1,22 @@
+{
+    "name": "coffee-pricer-exercise",
+    "version": "1.0.0",
+    "description": "TypeScript solution for coffee vending machine pricing exercise",
+    "main": "dist/pricer.js",
+    "scripts": {
+      "test": "jest",
+      "test:watch": "jest --watch",
+      "build": "tsc",
+      "typecheck": "tsc --noEmit"
+    },
+    "devDependencies": {
+      "@types/jest": "^29.5.12",
+      "jest": "^29.7.0",
+      "ts-jest": "^29.1.2",
+      "typescript": "^5.4.5"
+    },
+    "jest": {
+      "preset": "ts-jest",
+      "testEnvironment": "node"
+    }
+}
